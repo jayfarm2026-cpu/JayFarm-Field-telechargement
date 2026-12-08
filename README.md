@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/35921235/README.md)
 # JayFarm Field
 
-Version de test de JayFarm Field 1.1.8. Les données et les documents générés doivent être vérifiés avant tout usage officiel.
+Version de test de JayFarm Field 1.1.12. Les données et les documents générés doivent être vérifiés avant tout usage officiel.
 
 La connexion internet est requise pour le fonctionnement. Les retours d’expérience et les signalements de problèmes sont les bienvenus.
 
